@@ -1,0 +1,44 @@
+{
+  "nb": {
+    "accuracy": 86.77,
+    "precision": 94.74,
+    "recall": 57.6,
+    "f1": 71.64,
+    "train_seconds": 0.002
+  },
+  "lr": {
+    "accuracy": 94.04,
+    "precision": 90.49,
+    "recall": 88.8,
+    "f1": 89.64,
+    "train_seconds": 0.045
+  },
+  "rf": {
+    "accuracy": 95.36,
+    "precision": 92.92,
+    "recall": 90.93,
+    "f1": 91.91,
+    "train_seconds": 0.319
+  },
+  "knn": {
+    "accuracy": 87.86,
+    "precision": 72.8,
+    "recall": 92.8,
+    "f1": 81.59,
+    "train_seconds": 0.001
+  },
+  "svm": {
+    "accuracy": 97.91,
+    "precision": 95.31,
+    "recall": 97.6,
+    "f1": 96.44,
+    "train_seconds": 18.94
+  },
+  "ensemble": {
+    "accuracy": 97.14,
+    "precision": 95.68,
+    "recall": 94.4,
+    "f1": 95.03,
+    "train_seconds": null
+  }
+}
